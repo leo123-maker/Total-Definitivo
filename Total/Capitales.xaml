@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Total.Capitales"
+             Title="Capitales"
+             BackgroundImageSource="mundo2.jpg">
+    <VerticalStackLayout Spacing="25">
+        <Label 
+            x:Name="Pregunta"
+            Text="Pregunta"
+            VerticalOptions="Start" 
+            HorizontalOptions="Start"
+            Margin="10"
+            FontFamily="Verdana"
+            FontAttributes="Bold"
+            BackgroundColor="White"
+            TextColor="Blue"
+            FontSize="25"/>
+        
+        <Button
+            x:Name="primero"
+            Text="Regresar a la pagina principal" 
+            SemanticProperties.Hint="Regresa a la pagina principal"
+            HorizontalOptions="Fill"
+            Clicked="respuesta"
+            BackgroundColor="LightGray"
+            BorderWidth="2"
+            BorderColor="Black"
+            FontAttributes="Bold"
+            FontFamily="Georgia"
+            WidthRequest="170"/>
+        <Button
+            x:Name="segundo"
+            Text="Regresar a la pagina principal" 
+            SemanticProperties.Hint="Regresa a la pagina principal"
+            HorizontalOptions="Fill"
+            Clicked="respuesta"
+            BackgroundColor="LightGray"
+            BorderWidth="2"
+            BorderColor="Black"
+            FontAttributes="Bold"
+            FontFamily="Georgia"
+            WidthRequest="170"/>
+        
+        <Button
+            x:Name="tercero"
+            Text="Regresar a la pagina principal" 
+            SemanticProperties.Hint="Regresa a la pagina principal"
+            HorizontalOptions="Fill"
+            Clicked="respuesta"
+            BackgroundColor="LightGray"
+            BorderWidth="2"
+            BorderColor="Black"
+            FontAttributes="Bold"
+            FontFamily="Georgia"
+            WidthRequest="170"/>
+        
+        <Button
+            x:Name="cuarto"
+            Text="Regresar a la pagina principal" 
+            SemanticProperties.Hint="Regresa a la pagina principal"
+            HorizontalOptions="Fill"
+            Clicked="respuesta"
+            BackgroundColor="LightGray"
+            BorderWidth="2"
+            BorderColor="Black"
+            FontAttributes="Bold"
+            FontFamily="Georgia"
+            WidthRequest="170"/>
+        
+        <Button
+            x:Name="siguiente"
+            Text="Siguiente Pregunta" 
+            HorizontalOptions="Fill"
+            Clicked="siguiente1"
+            BackgroundColor="LightGray"
+            BorderWidth="2"
+            BorderColor="Black"
+            FontAttributes="Bold"
+            FontFamily="Georgia"
+            WidthRequest="195"/>
+        
+    </VerticalStackLayout>
+</ContentPage>

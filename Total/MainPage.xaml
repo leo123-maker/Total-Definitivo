@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Total.MainPage"
+             BackgroundImageSource="mundo.jpg"
+             Title="Bienvenido al juego">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="30">
+
+            <Label
+                Text="Elije una opcion Para Jugar"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1"
+                FontAttributes="Bold"
+                FontFamily="Verdana"/>
+
+            <Button
+                x:Name="Paises"
+                Text="Paises de 10 Capitales" 
+                SemanticProperties.Hint="Counts the number of times you click"
+                HorizontalOptions="Fill"
+                Clicked="pagina3_clikcked"
+                WidthRequest="190"
+                BackgroundColor="LightBlue"
+                BorderWidth="2"
+                BorderColor="Orange"
+                FontAttributes="Bold"
+                FontFamily="Georgia"
+                />
+
+            <Button
+               x:Name="Capitales"
+               Text="Capitales de 10 Paises" 
+               SemanticProperties.Hint="Counts the number of times you click"
+               HorizontalOptions="Fill"
+               Clicked="pagina2_clikcked"
+               WidthRequest="190"
+               BackgroundColor="LightBlue"
+               BorderWidth="2"
+               BorderColor="Orange"
+               FontAttributes="Bold"
+               FontFamily="Georgia"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
